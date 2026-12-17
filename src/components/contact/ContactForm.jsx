@@ -10,6 +10,7 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
 const INITIAL = {
   name: "",
   email: "",
+  phone: "",
   subject: "",
   message: "",
   company_website: "",
@@ -18,6 +19,7 @@ const INITIAL = {
 const FIELDS = [
   { name: "name", label: "Your name", type: "text", placeholder: "AADHI", autoComplete: "name" },
   { name: "email", label: "Email", type: "email", placeholder: "you@example.com", autoComplete: "email" },
+  { name: "phone", label: "Phone number (optional)", type: "tel", placeholder: "+91 98765 43210", autoComplete: "tel" },
   { name: "subject", label: "Subject", type: "text", placeholder: "AI dashboard for a small business", autoComplete: "off" },
 ];
 

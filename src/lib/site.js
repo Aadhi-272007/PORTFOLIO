@@ -15,7 +15,7 @@ export const PROFILE = {
   graduation: "2029",
   location: "Chennai, India",
   identityNote: "B.Tech AI & ML · Rajalakshmi Engineering College · Class of 2029",
-  photo: "/images/tharun-portrait.webp",
+  photo: "/images/tharun-portrait.png",
 };
 
 export const NAV = [

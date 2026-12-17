@@ -1,7 +1,6 @@
 import { Fragment } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, Github, Linkedin } from "lucide-react";
-import { Image } from "@/components/ui/image";
 import Ambient from "@/components/ui-kit/Ambient";
 import Magnetic from "@/components/ui-kit/Magnetic";
 import Reveal from "@/components/ui-kit/Reveal";
@@ -134,12 +133,12 @@ export default function Hero() {
             aria-hidden="true"
           />
           <div className="relative aspect-[4/5] overflow-hidden rounded-[1.7rem] border border-white/[0.12] bg-[#0b0d14]">
-            <Image
+            <img
               src={PROFILE.photo}
               alt={`${PROFILE.name}, AI and Machine Learning student at Rajalakshmi Engineering College`}
               className="h-full w-full object-cover object-[center_28%]"
-              fittingType="fill"
               loading="eager"
+              fetchPriority="high"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07080D] via-[#07080D]/8 to-transparent" />
             <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/[0.06]" />

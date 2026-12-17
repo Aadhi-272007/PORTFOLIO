@@ -8,7 +8,10 @@ export function getDb() {
     process.env.DATABASE_URL ||
     process.env.POSTGRES_URL ||
     process.env.NEON_DATABASE_URL ||
-    process.env.DATABASE_URL_UNPOOLED;
+    process.env.PORTFOLIO_DB_DATABASE_URL ||
+    process.env.PORTFOLIO_DB_POSTGRES_URL ||
+    process.env.DATABASE_URL_UNPOOLED ||
+    process.env.PORTFOLIO_DB_DATABASE_URL_UNPOOLED;
 
   if (!url) {
     throw new Error("Database is not configured. Set DATABASE_URL in the server environment.");
