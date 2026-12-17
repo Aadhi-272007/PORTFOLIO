@@ -1,4 +1,4 @@
-# Tharun Aadhithya — Personal Portfolio
+# Aadhi— Personal Portfolio
 
 <p align="center">
   <strong>AI & Machine Learning Student | Developer | Technology Enthusiast</strong>
